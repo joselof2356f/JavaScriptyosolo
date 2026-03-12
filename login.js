@@ -35,4 +35,3 @@ function validarAcceso() {
 }
 
 // ejecutar función
-validarAcceso
